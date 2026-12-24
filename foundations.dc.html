@@ -10,13 +10,14 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Poppins:wght@600&family=Roboto:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:FLAR,wght@0..100,100..900&family=Poppins:wght@600&family=Roboto:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <script src="./image-slot.js"></script>
 <style>
   *{box-sizing:border-box}
   :root{
     scroll-behavior:smooth;
     color-scheme:dark;
+    --font-display:'Commissioner',system-ui,sans-serif; --display-axes:"FLAR" 100;
     --bg:#0A0A0A; --raised:#171717; --sunken:#1F1F1F; --rule:#2E2E2E;
     --faint:#8F8F8F; --muted:#A1A1A1; --ink-soft:#D4D4D4; --ink:#FFFFFF;
     --ink-hover:#E5E5E5; --on-ink:#0A0A0A; --signal:#FF6166;
@@ -27,7 +28,7 @@
     --faint:#737373; --muted:#525252; --ink-soft:#404040; --ink:#000000;
     --ink-hover:#333333; --on-ink:#FFFFFF; --signal:#CC0000;
   }
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Roboto',system-ui,sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Roboto',system-ui,sans-serif;font-variation-settings:var(--display-axes);-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
   a{color:var(--ink);text-decoration:none}
   a:hover{color:var(--muted)}
   ::selection{background:var(--ink);color:var(--on-ink)}
@@ -76,7 +77,7 @@
     <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
       <div data-photo="data-photo" style="position:relative;width:56px;height:56px;flex:0 0 auto;border-radius:50%;overflow:hidden"><img src="images/burj-view.jpg" alt="Mikael Ribeiro" style="position:absolute;width:248%;height:auto;left:-121%;top:-36%;display:block" /></div>
       <div style="min-width:0">
-        <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;line-height:1.15;letter-spacing:-0.025em">Mikael Ribeiro</div>
+        <div style="font-family:var(--font-display);font-weight:700;font-size:21px;line-height:1.15;letter-spacing:-0.01em">Mikael Ribeiro</div>
         <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);letter-spacing:0.04em">@mikkaiser</div>
       </div>
     </div>
@@ -123,8 +124,8 @@
 
     <section style="margin-bottom:clamp(40px,6vw,72px)" data-reveal="data-reveal">
       <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--faint);margin-bottom:14px">Acta · Design system</div>
-      <h1 style="margin:0 0 18px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(36px,5.6vw,62px);line-height:1;letter-spacing:-0.04em;max-width:15ch">The parts this site is built from.</h1>
-      <p style="margin:0;font-size:15px;line-height:1.7;color:var(--ink-soft);max-width:64ch">Every token, type step and component state used across the portfolio and the blog. Bricolage Grotesque for names and titles, Roboto for everything you scan, JetBrains Mono for anything countable. Monochrome throughout: no hue carries meaning, so hierarchy comes from weight, size and a single background step. Dark is the default; every token has a light counterpart and the rail switches between them.</p>
+      <h1 style="margin:0 0 18px;font-family:var(--font-display);font-weight:800;font-size:clamp(34px,5.3vw,58px);line-height:1;letter-spacing:-0.02em;max-width:15ch">The parts this site is built from.</h1>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:var(--ink-soft);max-width:64ch">Every token, type step and component state used across the portfolio and the blog. Commissioner for names and titles, Roboto for everything you scan, JetBrains Mono for anything countable. Monochrome throughout: no hue carries meaning, so hierarchy comes from weight, size and a single background step. Dark is the default; every token has a light counterpart and the rail switches between them.</p>
     </section>
 
     <section id="color" style="margin-bottom:clamp(40px,6vw,72px)" data-reveal="data-reveal">
@@ -200,21 +201,21 @@
     <section id="type" style="margin-bottom:clamp(40px,6vw,72px)" data-reveal="data-reveal">
       <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:1px solid var(--ink);margin-bottom:22px">
         <h2 style="margin:0;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600">02 · Typography</h2>
-        <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint)">Bricolage · Roboto · JetBrains Mono · Poppins</span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint)">Commissioner · Roboto · JetBrains Mono · Poppins</span>
       </div>
 
       <div style="display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(36px,5.6vw,62px);line-height:1;letter-spacing:-0.04em;min-width:0">Display</div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.7;color:var(--faint);letter-spacing:0.04em">BRICOLAGE GROTESQUE 800<br />clamp(36px, 5.6vw, 62px)<br />LH 1 · LS −0.04em<br />max 15ch</div>
+          <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(34px,5.3vw,58px);line-height:1;letter-spacing:-0.02em;min-width:0">Display</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.7;color:var(--faint);letter-spacing:0.04em">COMMISSIONER 800<br />clamp(34px, 5.3vw, 58px)<br />LH 1 · LS −0.02em · FLAR 100<br />max 15ch</div>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,38px);line-height:1.08;letter-spacing:-0.04em;min-width:0">Page title</div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.7;color:var(--faint);letter-spacing:0.04em">BRICOLAGE GROTESQUE 800<br />clamp(24px, 3.4vw, 38px)<br />LH 1.08 · LS −0.04em</div>
+          <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(24px,3.2vw,36px);line-height:1.08;letter-spacing:-0.02em;min-width:0">Page title</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.7;color:var(--faint);letter-spacing:0.04em">COMMISSIONER 800<br />clamp(24px, 3.2vw, 36px)<br />LH 1.08 · LS −0.02em</div>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.025em;min-width:0">Entry title</div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.7;color:var(--faint);letter-spacing:0.04em">BRICOLAGE GROTESQUE 700<br />20px · the owner’s name 16px<br />LH 1.2 · LS −0.025em</div>
+          <div style="font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.01em;min-width:0">Entry title</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.7;color:var(--faint);letter-spacing:0.04em">COMMISSIONER 700<br />20px · the owner’s name 16px<br />LH 1.2 · LS −0.01em</div>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)">
           <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;min-width:0">Section head</div>
@@ -286,7 +287,7 @@
           <div style="display:flex;flex-direction:column;gap:11px">
             <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-soft)"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint)">01</span> &nbsp;The rail never scrolls away. It carries the name, the map and the contact.</p>
             <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-soft)"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint)">02</span> &nbsp;Every entry is a row with a mono date gutter. Work and posts share the row.</p>
-            <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-soft)"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint)">03</span> &nbsp;Bricolage Grotesque for names and titles. Roboto for what you scan. JetBrains Mono for what you count.</p>
+            <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-soft)"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint)">03</span> &nbsp;Commissioner for names and titles. Roboto for what you scan. JetBrains Mono for what you count.</p>
             <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-soft)"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint)">04</span> &nbsp;No shadows. Boundaries are 1px rules, depth is one background step.</p>
             <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-soft)"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint)">05</span> &nbsp;Nothing is coloured except a field error. Emphasis is weight and size.</p>
           </div>
@@ -426,7 +427,7 @@
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums;padding-top:4px">2025</div>
           <div style="min-width:0">
             <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:5px">
-              <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.025em">Student Management Platform</span>
+              <span style="font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.01em">Student Management Platform</span>
               <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint)">ADVETI</span>
             </div>
             <p style="margin:0;font-size:13px;line-height:1.55;color:var(--muted);max-width:60ch">Training tracking, performance monitoring and reporting for Emirates Skills and WorldSkills competitors. Next.js and MariaDB.</p>
@@ -436,7 +437,7 @@
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums;padding-top:4px">2023</div>
           <div style="min-width:0">
             <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:5px">
-              <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.025em">SotreqLink</span>
+              <span style="font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.01em">SotreqLink</span>
               <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint)">Radix · hover state</span>
             </div>
             <p style="margin:0;font-size:13px;line-height:1.55;color:var(--muted);max-width:60ch">Roughly 15 microservices over RabbitMQ, Docker and Kubernetes, with Grafana, Loki and Prometheus for observability.</p>
@@ -449,7 +450,7 @@
         <a href="#" style="display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:clamp(10px,1.6vw,20px);align-items:baseline;padding:13px 14px;border-bottom:1px solid var(--rule);transition:background 120ms" style-hover="background:var(--raised)">
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums">03·26</div>
           <div style="min-width:0">
-            <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.025em;margin-bottom:3px">Clean architecture in a government codebase</div>
+            <div style="font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.01em;margin-bottom:3px">Clean architecture in a government codebase</div>
             <div style="font-size:12px;line-height:1.5;color:var(--muted);max-width:58ch">What survives contact with a ten-year-old Oracle schema.</div>
           </div>
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);white-space:nowrap">8 min</div>
@@ -457,7 +458,7 @@
         <a href="#" style="display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:clamp(10px,1.6vw,20px);align-items:baseline;padding:13px 14px;border-bottom:1px solid var(--rule);background:var(--raised)">
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums">01·26</div>
           <div style="min-width:0">
-            <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.025em;margin-bottom:3px">Preparing for WorldSkills as an expert</div>
+            <div style="font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-0.01em;margin-bottom:3px">Preparing for WorldSkills as an expert</div>
             <div style="font-size:12px;line-height:1.5;color:var(--muted);max-width:58ch">Hover state. Coaching the module you once competed in.</div>
           </div>
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);white-space:nowrap">6 min</div>
@@ -610,16 +611,16 @@
         <div data-artgrid="data-artgrid">
         <article style="min-width:0">
           <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:14px;font-variant-numeric:tabular-nums">14 March 2026 · 8 min · Architecture</div>
-          <h3 style="margin:0 0 16px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,38px);line-height:1.08;letter-spacing:-0.04em">Clean architecture in a government codebase</h3>
+          <h3 style="margin:0 0 16px;font-family:var(--font-display);font-weight:800;font-size:clamp(24px,3.2vw,36px);line-height:1.08;letter-spacing:-0.02em">Clean architecture in a government codebase</h3>
           <p style="margin:0 0 22px;font-weight:400;font-size:20px;line-height:1.5;letter-spacing:-0.01em;max-width:44ch">What survives contact with a ten-year-old Oracle schema, and what you quietly give up.</p>
 
-          <h4 id="a-contract" style="margin:0 0 12px;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15;letter-spacing:-0.025em;font-weight:700;scroll-margin-top:24px">The schema is the contract</h4>
+          <h4 id="a-contract" style="margin:0 0 12px;font-family:var(--font-display);font-size:24px;line-height:1.15;letter-spacing:-0.01em;font-weight:700;scroll-margin-top:24px">The schema is the contract</h4>
 
           <p style="margin:0 0 18px;font-size:15px;line-height:1.7;color:var(--ink-soft)">Every layered-architecture diagram assumes you own the data model. In a system that has been running since before you arrived, you do not. The schema is the contract, and the domain has to be reconstructed around it rather than derived from it.</p>
 
           <p style="margin:0 0 18px;font-size:15px;line-height:1.7;color:var(--ink-soft)">The pragmatic version keeps the boundary at the repository and lets <code data-code="data-code" style="font-family:'JetBrains Mono',monospace;font-weight:600;font-size:13px;background:#111216;color:#F8F8F2;border:1px solid #232428;border-radius:4px;padding:2px 6px">Entity Framework</code> map to views instead of tables. Reads go through projections, writes go through stored procedures that already encode two years of business rules nobody documented.</p>
 
-          <h4 id="a-boundary" style="margin:32px 0 12px;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15;letter-spacing:-0.025em;font-weight:700;scroll-margin-top:24px">Where the boundary lands</h4>
+          <h4 id="a-boundary" style="margin:32px 0 12px;font-family:var(--font-display);font-size:24px;line-height:1.15;letter-spacing:-0.01em;font-weight:700;scroll-margin-top:24px">Where the boundary lands</h4>
 
           <figure style="margin:0 0 18px;border-radius:12px;overflow:hidden;background:#111216;border:1px solid #232428;box-shadow:0 14px 40px rgba(0,0,0,0.32)">
             <div style="display:flex;align-items:center;gap:16px;padding:13px 16px;flex-wrap:wrap">
@@ -647,7 +648,7 @@
             </div>
           </figure>
 
-          <h4 id="a-buys" style="margin:32px 0 12px;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15;letter-spacing:-0.025em;font-weight:700;scroll-margin-top:24px">What it buys you</h4>
+          <h4 id="a-buys" style="margin:32px 0 12px;font-family:var(--font-display);font-size:24px;line-height:1.15;letter-spacing:-0.01em;font-weight:700;scroll-margin-top:24px">What it buys you</h4>
 
           <ul style="margin:0 0 18px;padding-left:20px;font-size:15px;line-height:1.7;color:var(--ink-soft)">
             <li style="margin-bottom:7px">The domain type never sees an Oracle column name.</li>
@@ -664,7 +665,7 @@
           </div>
           <div style="font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:22px;padding-left:11px;border-left:2px solid var(--rule)">The read path after the change. Writes still land in the procedures on the right.</div>
 
-          <h4 id="a-after" style="margin:32px 0 12px;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15;letter-spacing:-0.025em;font-weight:700;scroll-margin-top:24px">Two years on</h4>
+          <h4 id="a-after" style="margin:32px 0 12px;font-family:var(--font-display);font-size:24px;line-height:1.15;letter-spacing:-0.01em;font-weight:700;scroll-margin-top:24px">Two years on</h4>
 
           <p style="margin:0 0 28px;font-size:15px;line-height:1.7;color:var(--ink-soft)">Two years in, the boundary has held. The parts that broke were the ones where we let a controller reach past it because a deadline made the shortcut look cheap.</p>
 

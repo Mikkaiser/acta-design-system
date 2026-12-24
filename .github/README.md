@@ -10,14 +10,16 @@ It ships as 11 React components styled entirely with CSS custom properties: no p
 
 ## Type
 
-Four families, in the hierarchy of mikkaiser.com. Bricolage Grotesque names things, Roboto is what you read, JetBrains Mono is anything countable.
+Four families, in the hierarchy of mikkaiser.com. Commissioner names things, Roboto is what you read, JetBrains Mono is anything countable.
 
-<img src="images/type.png" alt="Type hierarchy: Bricolage Grotesque 800 display and 700 headings, Roboto text, JetBrains Mono labels and numerals, Poppins for the agent name" width="100%">
+Commissioner replaced Bricolage Grotesque on 2026-12-24, because AI tools pick that font for many sites. Its `FLAR` axis is set to 100, so the strokes widen at the ends like cut letters, still without serifs.
+
+<img src="images/type.png" alt="Type hierarchy: Commissioner 800 display and 700 headings, Roboto text, JetBrains Mono labels and numerals, Poppins for the agent name" width="100%">
 
 | Tier | Family | Use |
 | --- | --- | --- |
-| Display | Bricolage Grotesque 800, `-0.04em` | Hero (up to 62px), closing statements (48px), page titles, footer brand |
-| Headings | Bricolage Grotesque 700, `-0.025em` | Dialogs 24px, cards 21px, rows 20px, the name in the header 16px |
+| Display | Commissioner 800, `-0.02em` | Hero (up to 58px), closing statements (45px), page titles (36px), footer brand |
+| Headings | Commissioner 700, `-0.01em` | Dialogs 24px, cards 21px, rows 20px, the name in the header 16px |
 | Text | Roboto 400, buttons at 500 | Lead 20px, body 15px, small 13px, section eyebrows 10px caps |
 | Mono | JetBrains Mono 400 and 600 | Labels, dates, stats, and every line of code |
 | Accent | Poppins 600 | The AI agent's name label, nothing else |
