@@ -1,0 +1,12 @@
+{
+  "family": "Familjen Grotesk",
+  "google": "Familjen+Grotesk:wght@400..700",
+  "googleStatic": "Familjen+Grotesk:wght@700",
+  "license": "https://raw.githubusercontent.com/google/fonts/main/ofl/familjengrotesk/OFL.txt",
+  "axes": "normal",
+  "weightDisplay": 700,
+  "weightHeading": 700,
+  "trackingDisplay": "-0.035em",
+  "trackingHeading": "-0.015em",
+  "scale": 1
+}

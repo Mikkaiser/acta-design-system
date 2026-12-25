@@ -1,0 +1,13 @@
+/* Generated from display-font.json by "npm run font". Don't edit it here. */
+:root {
+  /* An app that loads fonts/display.woff2 itself names it in --font-acta. */
+  --font-display: var(--font-acta, 'Familjen Grotesk'), system-ui, sans-serif;
+  /* Extra axes of the font. A "font:" shorthand resets them. */
+  --display-axes: normal;
+  --weight-display: 700;
+  --weight-heading: 700;
+  --ls-display: -0.035em;
+  --ls-heading: -0.015em;
+  /* How big this font must be set to look as big as Familjen Grotesk. */
+  --display-scale: 1;
+}

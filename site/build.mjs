@@ -85,7 +85,7 @@ const head = `<meta charset="utf-8">
 <meta name="creator" content="${esc(OWNER.name)}">
 <meta name="publisher" content="${esc(OWNER.name)}">
 <meta name="application-name" content="Acta">
-<meta name="keywords" content="Acta design system,Mikkaiser,Mikael Ribeiro Simoes,mikkaiser.com,React design system,design tokens,Commissioner">
+<meta name="keywords" content="Acta design system,Mikkaiser,Mikael Ribeiro Simoes,mikkaiser.com,React design system,design tokens,${esc(JSON.parse(fs.readFileSync(path.join(root, 'display-font.json'), 'utf8')).family)}">
 <link rel="author" href="${OWNER.url}">
 <link rel="me" href="${OWNER.url}">
 <link rel="me" href="https://github.com/Mikkaiser">

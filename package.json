@@ -1,14 +1,38 @@
 {
   "name": "acta-design-system",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Acta, the design system behind Mikael Ribeiro's portfolio and blog.",
+  "repository": "github:Mikkaiser/acta-design-system",
   "type": "module",
   "module": "components/index.jsx",
   "types": "components/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./components/index.d.ts",
+      "default": "./components/index.jsx"
+    },
+    "./display.css": "./tokens/display.css",
+    "./display-font.json": "./display-font.json",
+    "./styles.css": "./styles.css",
+    "./tokens/*": "./tokens/*",
+    "./fonts/*": "./fonts/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "components",
+    "display-font.json",
+    "fonts",
+    "styles.css",
+    "tokens"
+  ],
+  "scripts": {
+    "font": "node scripts/display-font.mjs",
+    "site": "node site/build.mjs"
+  },
   "peerDependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0"
+    "react": ">=18",
+    "react-dom": ">=18"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",

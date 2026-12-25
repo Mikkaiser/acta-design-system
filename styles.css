@@ -1,5 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Commissioner:FLAR,wght@0..100,100..900&family=Poppins:wght@600&family=Roboto:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Poppins:wght@600&family=Roboto:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
 @import "tokens/colors.css";
+@import "tokens/display.css";
 @import "tokens/typography.css";
 @import "tokens/spacing.css";
 @import "tokens/code.css";

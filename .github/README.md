@@ -10,16 +10,16 @@ It ships as 11 React components styled entirely with CSS custom properties: no p
 
 ## Type
 
-Four families, in the hierarchy of mikkaiser.com. Commissioner names things, Roboto is what you read, JetBrains Mono is anything countable.
+Four families, in the hierarchy of mikkaiser.com. Familjen Grotesk names things, Roboto is what you read, JetBrains Mono is anything countable.
 
-Commissioner replaced Bricolage Grotesque on 2026-12-24, because AI tools pick that font for many sites. Its `FLAR` axis is set to 100, so the strokes widen at the ends like cut letters, still without serifs.
+Familjen Grotesk replaced Commissioner on 2026-12-25, for more personality. It lives in one file, [`display-font.json`](../display-font.json), and the sites that install Acta follow it: see [Changing the display font](../readme.md#changing-the-display-font).
 
-<img src="images/type.png" alt="Type hierarchy: Commissioner 800 display and 700 headings, Roboto text, JetBrains Mono labels and numerals, Poppins for the agent name" width="100%">
+<img src="images/type.png" alt="Type hierarchy: Familjen Grotesk 700 display and headings, Roboto text, JetBrains Mono labels and numerals, Poppins for the agent name" width="100%">
 
 | Tier | Family | Use |
 | --- | --- | --- |
-| Display | Commissioner 800, `-0.02em` | Hero (up to 58px), closing statements (45px), page titles (36px), footer brand |
-| Headings | Commissioner 700, `-0.01em` | Dialogs 24px, cards 21px, rows 20px, the name in the header 16px |
+| Display | Familjen Grotesk 700, `-0.035em` | Hero (up to 64px), closing statements (49px), page titles (39px), footer brand |
+| Headings | Familjen Grotesk 700, `-0.015em` | Dialogs 25px, cards 22px, rows 21px, the name in the header 16px |
 | Text | Roboto 400, buttons at 500 | Lead 20px, body 15px, small 13px, section eyebrows 10px caps |
 | Mono | JetBrains Mono 400 and 600 | Labels, dates, stats, and every line of code |
 | Accent | Poppins 600 | The AI agent's name label, nothing else |
@@ -66,7 +66,7 @@ The [brand book](../readme.md) has the full reasoning: voice, spacing, motion, l
 
 ## Using it
 
-The package entry imports `styles.css` itself, so tokens and fonts arrive with the first component you import. React 18 is a peer dependency, and the components are plain JSX, so your bundler needs to compile this package (for example `transpilePackages` in Next.js).
+The package entry imports `styles.css` itself, so tokens and fonts arrive with the first component you import. React 18 or later is a peer dependency, and the components are plain JSX, so your bundler needs to compile this package (for example `transpilePackages` in Next.js).
 
 ```bash
 npm install github:Mikkaiser/acta-design-system

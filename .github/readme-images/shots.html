@@ -12,12 +12,12 @@
 
   /* social card, 1200x630 */
   #og { width: 1200px; height: 630px; padding: 64px 72px; display: grid; grid-template-columns: 1fr 360px; gap: 48px; align-items: end; margin-bottom: 40px; }
-  #og .name { font-family: var(--font-display); font-weight: 800; font-size: 158px; line-height: .88; letter-spacing: -0.02em; margin: 18px 0 26px; }
+  #og .name { font-family: var(--font-display); font-weight: var(--weight-display); font-size: 172px; line-height: .88; letter-spacing: var(--ls-display); margin: 18px 0 26px; }
   #og .lead { font-size: 24px; line-height: 1.45; letter-spacing: -0.01em; color: var(--muted); max-width: 26ch; margin: 0 0 30px; }
 
   /* cover */
   #cover { display: grid; grid-template-columns: 1fr 420px; gap: 48px; align-items: end; padding: 72px 56px 56px; }
-  #cover .name { font-family: var(--font-display); font-weight: 800; font-size: 139px; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  #cover .name { font-family: var(--font-display); font-weight: var(--weight-display); font-size: 152px; line-height: .9; letter-spacing: var(--ls-display); margin: 0; }
   #cover .lead { font-size: var(--size-lead); line-height: var(--lh-lead); letter-spacing: var(--ls-lead); color: var(--muted); max-width: 30ch; margin: 24px 0 28px; }
   #cover svg { display: block; }
 
@@ -31,7 +31,7 @@
   #colors { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; }
   .pal { padding: 48px; }
   .pal.light { background: #FFFFFF; color: #000; }
-  .pal h3 { font-family: var(--font-display); font-weight: 700; font-size: 21px; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .pal h3 { font-family: var(--font-display); font-weight: var(--weight-heading); font-size: var(--size-h3); letter-spacing: var(--ls-heading); margin: 0 0 6px; }
   .pal .mono { margin-bottom: 24px; }
   .pal.light .mono { color: #737373; }
   .sw { display: grid; grid-template-columns: 44px 1fr auto; gap: 16px; align-items: center; padding: 9px 0; border-top: 1px solid #2E2E2E; font-size: 14px; }
@@ -49,7 +49,7 @@
   /* photos */
   #photos .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; align-items: start; }
   #photos .tier { display: grid; gap: 18px; align-content: start; }
-  #photos .tier h3 { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -0.01em; margin: 0; }
+  #photos .tier h3 { font-family: var(--font-display); font-weight: var(--weight-heading); font-size: var(--size-entry-title); letter-spacing: var(--ls-heading); margin: 0; }
   #photos .tier p { margin: 0; font-size: var(--size-small); line-height: var(--lh-small); color: var(--muted); }
 </style>
 </head>
@@ -77,10 +77,10 @@
 
 <section class="shot" id="cover">
   <div>
-    <div class="mono">Design system · v1.0.0</div>
+    <div class="mono">Design system</div>
     <h1 class="name">Acta</h1>
     <p class="lead">Latin for &ldquo;things done&rdquo;. The design system behind mikkaiser.com, where every piece of content is a dated record of work that shipped.</p>
-    <div class="mono">11 components · dark and light · Commissioner, Roboto, JetBrains Mono</div>
+    <div class="mono">11 components · dark and light · Familjen Grotesk, Roboto, JetBrains Mono</div>
   </div>
   <svg viewBox="0 0 420 300" width="420" height="300" aria-hidden="true">
     <rect x="0" y="0" width="168" height="300" fill="var(--ink)"/>
@@ -98,12 +98,12 @@
 <section class="shot" id="type">
   <div id="type-head"></div>
   <div class="trow">
-    <div class="mono spec"><b>Display</b>Commissioner 800 · FLAR 100<br>clamp(34px, 5.3vw, 58px) · −0.02em</div>
-    <div style="font-family:var(--font-display);font-weight:800;font-size:58px;line-height:1;letter-spacing:-0.02em">Hi, my name is Mikael</div>
+    <div class="mono spec"><b>Display</b>Familjen Grotesk 700<br>clamp(37px, 5.8vw, 64px) · −0.035em</div>
+    <div style="font-family:var(--font-display);font-weight:var(--weight-display);font-size:64px;line-height:1;letter-spacing:var(--ls-display)">Hi, my name is Mikael</div>
   </div>
   <div class="trow">
-    <div class="mono spec"><b>Headings</b>Commissioner 700 · FLAR 100<br>24 · 21 · 20 · 16px · −0.01em</div>
-    <div style="font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.15;letter-spacing:-0.01em">Workshop Management System</div>
+    <div class="mono spec"><b>Headings</b>Familjen Grotesk 700<br>25 · 22 · 21 · 16px · −0.015em</div>
+    <div style="font-family:var(--font-display);font-weight:var(--weight-heading);font-size:var(--size-heading);line-height:1.15;letter-spacing:var(--ls-heading)">Workshop Management System</div>
   </div>
   <div class="trow">
     <div class="mono spec"><b>Text</b>Roboto 400 · 500 buttons<br>lead 20 · body 15 · small 13px</div>

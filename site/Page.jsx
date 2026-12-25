@@ -2,6 +2,7 @@ import React from 'react';
 import {
   Avatar, Button, CodeSnap, EntryRow, Field, Figure, MoodImage, SectionHead, Syn, Tag, TocList,
 } from '../components/index.jsx';
+import font from '../display-font.json';
 import { SITE, REPO, OWNER } from './meta.js';
 import { LoadBalancer } from './LoadBalancer.jsx';
 
@@ -101,11 +102,14 @@ const COLOURS = [
 ];
 
 const display = (size, weight, lh, ls) => ({ fontFamily: 'var(--font-display)', fontWeight: weight, fontSize: size, lineHeight: lh, letterSpacing: ls });
+// Named from display-font.json, so this page follows a change of font.
+const FACE = font.family.toUpperCase();
+const LS = { display: font.trackingDisplay.replace('-', '−'), heading: font.trackingHeading.replace('-', '−') };
 const TYPE = [
-  [<div style={display('var(--size-display)', 'var(--weight-display)', 'var(--lh-display)', 'var(--ls-display)')}>Display</div>, ['COMMISSIONER 800', 'clamp(34px, 5.3vw, 58px)', 'LH 1 · LS −0.02em · FLAR 100', 'max 15ch']],
-  [<div style={display('var(--size-page-title)', 'var(--weight-display)', 'var(--lh-page-title)', 'var(--ls-page-title)')}>Page title</div>, ['COMMISSIONER 800', 'clamp(24px, 3.2vw, 36px)', 'LH 1.08 · LS −0.02em']],
-  [<div style={display('var(--size-heading)', 'var(--weight-heading)', 'var(--lh-heading)', 'var(--ls-heading)')}>Heading</div>, ['COMMISSIONER 700', '24px in articles · 21px on cards', 'LH 1.15 · LS −0.01em']],
-  [<div style={display('var(--size-entry-title)', 'var(--weight-heading)', 'var(--lh-entry-title)', 'var(--ls-entry-title)')}>Entry title</div>, ['COMMISSIONER 700', '20px · the owner’s name 16px', 'LH 1.2 · LS −0.01em']],
+  [<div style={display('var(--size-display)', 'var(--weight-display)', 'var(--lh-display)', 'var(--ls-display)')}>Display</div>, [`${FACE} ${font.weightDisplay}`, 'clamp(37px, 5.8vw, 64px)', `LH 1 · LS ${LS.display}`, 'max 15ch']],
+  [<div style={display('var(--size-page-title)', 'var(--weight-display)', 'var(--lh-page-title)', 'var(--ls-page-title)')}>Page title</div>, [`${FACE} ${font.weightDisplay}`, 'clamp(25px, 3.5vw, 39px)', `LH 1.08 · LS ${LS.display}`]],
+  [<div style={display('var(--size-heading)', 'var(--weight-heading)', 'var(--lh-heading)', 'var(--ls-heading)')}>Heading</div>, [`${FACE} ${font.weightHeading}`, '25px in articles · 22px on cards', `LH 1.15 · LS ${LS.heading}`]],
+  [<div style={display('var(--size-entry-title)', 'var(--weight-heading)', 'var(--lh-entry-title)', 'var(--ls-entry-title)')}>Entry title</div>, [`${FACE} ${font.weightHeading}`, '21px · the owner’s name 16px', `LH 1.2 · LS ${LS.heading}`]],
   [<div style={{ fontSize: 'var(--size-section-head)', letterSpacing: 'var(--ls-section-head)', textTransform: 'uppercase', fontWeight: 'var(--weight-title)' }}>Section head</div>, ['ROBOTO 600', '10px · LS 0.18em · upper', 'sits on a 1px ink rule']],
   [<div style={{ fontSize: 'var(--size-lead)', lineHeight: 'var(--lh-lead)', letterSpacing: 'var(--ls-lead)' }}>Lead paragraph sets in Roboto at twenty over 1.5.</div>, ['ROBOTO 400', '20px / 1.5 · LS −0.01em', 'max 44ch · one per page']],
   [<div style={{ fontSize: 'var(--size-body)', lineHeight: 'var(--lh-body)', color: 'var(--ink-soft)' }}>Body copy sets in Roboto at fifteen over 1.7, capped near sixty-four characters so the measure stays readable next to a wide rail.</div>, ['ROBOTO 400', '15px / 1.7 · Ink soft', 'max 64ch']],
@@ -249,7 +253,7 @@ export function Page() {
         <section className="hero" aria-label="Overview" data-reveal="data-reveal">
           <div className="eyebrow">Acta · Design system</div>
           <h1>The parts this site is built from.</h1>
-          <p>Every token, type step and component state used across <a href={OWNER.url} rel="author">mikkaiser.com</a> and its blog. Commissioner for names and titles, Roboto for everything you scan, JetBrains Mono for anything countable. Monochrome throughout: no hue carries meaning, so hierarchy comes from weight, size and a single background step. Dark is the default; every token has a light counterpart and the rail switches between them.</p>
+          <p>Every token, type step and component state used across <a href={OWNER.url} rel="author">mikkaiser.com</a> and its blog. {font.family} for names and titles, Roboto for everything you scan, JetBrains Mono for anything countable. Monochrome throughout: no hue carries meaning, so hierarchy comes from weight, size and a single background step. Dark is the default; every token has a light counterpart and the rail switches between them.</p>
           <p>Acta is Latin for “things done”: Rome posted the <em>acta diurna</em>, a daily record of what had actually happened. Eleven React components carry it, styled entirely with CSS custom properties. The source is on <a href={REPO.url}>GitHub ↗</a>.</p>
         </section>
 
@@ -266,7 +270,7 @@ export function Page() {
           </div>
         </Section>
 
-        <Section id="type" meta="Commissioner · Roboto · JetBrains Mono · Poppins">
+        <Section id="type" meta={`${font.family} · Roboto · JetBrains Mono · Poppins`}>
           <div className="scale">
             {TYPE.map(([sample, spec], i) => (
               <div key={i} className="scale__row">{sample}<Spec lines={spec} /></div>
@@ -299,7 +303,7 @@ export function Page() {
               <Numbered large items={[
                 'The rail never scrolls away. It carries the name, the map and the contact.',
                 'Every entry is a row with a mono date gutter. Work and posts share the row.',
-                'Commissioner for names and titles. Roboto for what you scan. JetBrains Mono for what you count.',
+                `${font.family} for names and titles. Roboto for what you scan. JetBrains Mono for what you count.`,
                 'No shadows. Boundaries are 1px rules, depth is one background step.',
                 'Nothing is coloured except a field error. Emphasis is weight and size.',
               ]} />
@@ -523,7 +527,7 @@ export function Page() {
           <p className="intro" style={{ margin: '20px 0 0' }}>The rule token never carries text. Because the palette has no hue, no state depends on colour perception alone. Every state also changes weight, fill or border. Both themes clear 4.5:1 on every pair above.</p>
         </Section>
 
-        <Section id="install" meta="React 18 · npm">
+        <Section id="install" meta="React 18+ · npm">
           <p className="intro">The package entry brings its own stylesheet, so the tokens and the fonts arrive with the first import. The components are plain JSX, so let your bundler compile the package, for example with <code className="icode" data-code="data-code">transpilePackages</code> in Next.js.</p>
           <CodeSnap tabs={['terminal']} style={{ marginBottom: 'var(--space-6)' }}>
             <S kind="fn">npm</S>{' install '}<S kind="literal">{`github:${REPO.slug}`}</S>

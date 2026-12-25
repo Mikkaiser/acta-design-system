@@ -1,17 +1,10 @@
 /* Four families, no serif ever, in the hierarchy of mikkaiser.com.
-   Commissioner names things (800 display, 700 headings), Roboto is what you
-   scan, JetBrains Mono is anything countable and every code snippet.
-   Poppins 600 is kept for one job: the name label of the site's AI agent.
-   Commissioner replaced Bricolage Grotesque on 2026-12-24, because AI tools
-   had put that face on too many sites. */
+   The display font names things, Roboto is what you scan, JetBrains Mono is
+   anything countable and every code snippet. Poppins 600 is kept for one job:
+   the name label of the site's AI agent.
+   The display font has its own file, display.css, made from display-font.json:
+   family, weights, tracking and scale. The sizes below are for scale 1. */
 :root {
-  --font-display: 'Commissioner', system-ui, sans-serif;
-  /* The flare: stroke ends widen like cut letters, still without serifs.
-     base.css sets it on the body and everything inherits it; the other
-     families have no such axis. A "font:" shorthand resets it, so set
-     font-variation-settings: var(--display-axes) again after one. To swap the
-     display font, change these two tokens and the request in styles.css. */
-  --display-axes: "FLAR" 100;
   --font-title: 'Poppins', sans-serif;
   --font-body: 'Roboto', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
@@ -19,33 +12,29 @@
   --weight-body: 400;
   --weight-medium: 500;
   --weight-title: 600;
-  --weight-heading: 700;
-  --weight-display: 800;
   --weight-code: 600;
 
-  /* Display: the display font at 800. Tighter tracking and the flares touch. */
-  --size-display: clamp(34px, 5.3vw, 58px);
+  /* Display: --weight-display, --ls-display */
+  --size-display: calc(var(--display-scale) * clamp(37px, 5.8vw, 64px));
   --lh-display: 1;
-  --ls-display: -0.02em;
 
-  --size-display-2: clamp(26px, 4.3vw, 45px);
+  --size-display-2: calc(var(--display-scale) * clamp(29px, 4.7vw, 49px));
   --lh-display-2: 1.02;
 
-  --size-display-3: clamp(24px, 3.2vw, 38px);
+  --size-display-3: calc(var(--display-scale) * clamp(27px, 3.5vw, 41px));
 
-  --size-page-title: clamp(24px, 3.2vw, 36px);
+  --size-page-title: calc(var(--display-scale) * clamp(25px, 3.5vw, 39px));
   --lh-page-title: 1.08;
-  --ls-page-title: -0.02em;
+  --ls-page-title: var(--ls-display);
 
-  /* Headings: the display font at 700 */
-  --size-heading: 24px;
-  --size-h3: 21px;
+  /* Headings: --weight-heading, --ls-heading */
+  --size-heading: calc(var(--display-scale) * 25px);
+  --size-h3: calc(var(--display-scale) * 22px);
   --lh-heading: 1.15;
-  --ls-heading: -0.01em;
 
-  --size-entry-title: 20px;
+  --size-entry-title: calc(var(--display-scale) * 21px);
   --lh-entry-title: 1.2;
-  --ls-entry-title: -0.01em;
+  --ls-entry-title: var(--ls-heading);
 
   --size-button: 14px;
 
